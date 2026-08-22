@@ -6,6 +6,16 @@
 
 ---
 
+## 📸 效果预览
+
+### 🌙 暗色模式 (`vitesse-dark-custom`)
+![Dark Mode](assets/dark.png)
+
+### ☀️ 亮色模式 (`vitesse-light-custom`)
+![Light Mode](assets/light.png)
+
+---
+
 ## ✨ 核心设计哲学
 
 - **🌲 严格的色彩语义化分工**：
