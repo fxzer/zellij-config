@@ -1,0 +1,26 @@
+layout {
+    default_tab_template {
+        pane size=1 borderless=true {
+            plugin location="tab-bar"
+        }
+        children
+        pane size=2 borderless=true {
+            plugin location="status-bar"
+        }
+    }
+
+    // 标签页 1：开发与 AI 主工作台 (默认聚焦)
+    tab name="dev" focus=true {
+        pane split_direction="vertical" {
+            // 左侧 35%：完整高度的开发服务终端
+            pane name="Dev / Server" size="35%"
+            // 右侧 65%：主战场 AI (pi) 并默认聚焦
+            pane name="AI (pi)" size="65%" focus=true command="pi"
+        }
+    }
+
+    // 标签页 2：全屏 LazyGit 专属页面
+    tab name="git" {
+        pane name="LazyGit" command="lazygit"
+    }
+}
