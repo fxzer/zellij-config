@@ -5,7 +5,7 @@ themes {
     vitesse-dark-custom {
         fg "#dbd7ca"
         bg "#121212"
-        black "#1f242c"      // 顶底栏横条背景底色（中深石墨灰）
+        black "#242a32"      // 顶底栏横条背景底色（微淡柔和石墨灰）
         white "#2d3440"      // 箭头胶囊底色（稍亮一档的质感深灰）
         red "#cb7676"
         green "#42d392"      // 🌟 活力翡翠绿（明亮通透、高饱和度，与暖金橘黄完美同频）
@@ -15,10 +15,10 @@ themes {
         cyan "#5eaab5"
         orange "#f5a623"     // 明亮温暖金橘黄
 
-        // 🌟 顶底栏横条背景（中深石墨灰底 + 明快米白文字）
+        // 🌟 顶底栏横条背景（微淡柔和石墨灰底 + 明快米白文字）
         text_unselected {
             base 219 215 202         // 明快柔和米白字 (Ctrl+, Tip: 等) (#dbd7ca)
-            background 31 36 44      // 中深石墨灰底 (#1f242c)
+            background 36 42 50      // 🌟 微淡柔和石墨灰底 (#242a32)
             emphasis_0 66 211 146    // 🌟 活力翡翠绿按键字母 (#42d392)
             emphasis_1 66 211 146
             emphasis_2 99 148 191
@@ -79,7 +79,7 @@ themes {
     vitesse-light-custom {
         fg "#1f2328"         // 主文字：深石墨黑
         bg "#ffffff"         // 工作区底色：纯白
-        black "#e0e4e9"      // 🌟 质感淡灰横条背景底色（#e0e4e9，微加深更扎实）
+        black "#e7ebf0"      // 🌟 质感淡灰横条背景底色（#e7ebf0，微淡清爽）
         white "#c4ccd6"      // 胶囊灰与高亮灰
         red "#cb5c5c"        // 柔和珊瑚红
         green "#1c965c"      // 🌟 活力翡翠翠玉绿（高饱和度、高能量感，通透清晰）
@@ -89,10 +89,10 @@ themes {
         cyan "#145c74"       // 深青海蓝
         orange "#f5a623"     // 明亮温暖金橘黄
 
-        // 🌟 顶底栏横条背景（质感淡灰底 + 黑色字体，微深一档更具结构感）
+        // 🌟 顶底栏横条背景（质感淡灰底 + 黑色字体，微淡更清爽柔和）
         text_unselected {
             base 31 35 40            // 黑色字体 (Ctrl+, Tip: 等) (#1f2328)
-            background 224 228 233   // 🌟 质感淡灰底 (#e0e4e9)
+            background 231 235 240   // 🌟 质感淡灰底 (#e7ebf0)
             emphasis_0 28 150 92     // 🌟 活力翡翠绿按键字母 (#1c965c)
             emphasis_1 28 150 92
             emphasis_2 26 79 122
