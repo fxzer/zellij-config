@@ -79,7 +79,7 @@ themes {
     vitesse-light-custom {
         fg "#1f2328"         // 主文字：深石墨黑
         bg "#ffffff"         // 工作区底色：纯白
-        black "#e7ebf0"      // 🌟 质感淡灰横条背景底色（#e7ebf0，微淡清爽）
+        black "#eef1f4"      // 🌟 通透柔雾极淡灰横条底色（#eef1f4，再淡一档，更清爽自然）
         white "#c4ccd6"      // 胶囊灰与高亮灰
         red "#cb5c5c"        // 柔和珊瑚红
         green "#1c965c"      // 🌟 活力翡翠翠玉绿（高饱和度、高能量感，通透清晰）
@@ -89,10 +89,10 @@ themes {
         cyan "#145c74"       // 深青海蓝
         orange "#f5a623"     // 明亮温暖金橘黄
 
-        // 🌟 顶底栏横条背景（质感淡灰底 + 黑色字体，微淡更清爽柔和）
+        // 🌟 顶底栏横条背景（通透柔雾淡灰底 + 黑色字体，极淡优雅不抢戏）
         text_unselected {
             base 31 35 40            // 黑色字体 (Ctrl+, Tip: 等) (#1f2328)
-            background 231 235 240   // 🌟 质感淡灰底 (#e7ebf0)
+            background 238 241 244   // 🌟 通透柔雾淡灰底 (#eef1f4)
             emphasis_0 28 150 92     // 🌟 活力翡翠绿按键字母 (#1c965c)
             emphasis_1 28 150 92
             emphasis_2 26 79 122
